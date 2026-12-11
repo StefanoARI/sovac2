@@ -1,0 +1,6 @@
+{
+  "name": "SOVAC+ s.r.l. — Autoricambi",
+  "description": "Autoricambi auto e veicoli commerciali leggeri (incluso Fiat Ducato) a Brembate (BG) per officine e privati. Invia la foto del libretto su WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
